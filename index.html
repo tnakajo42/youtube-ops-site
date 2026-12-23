@@ -23,15 +23,17 @@
 <h2>できること</h2>
 <ul>
   <li>自分のチャンネルの動画の数字（再生、見られた時間、維持率、流入元、サムネイルの表示回数など）を読む</li>
-  <li>作った動画を<strong>非公開</strong>で YouTube に保存し、サムネイルを付ける</li>
+  <li>作った動画を<strong>非公開</strong>で YouTube に保存し、サムネイルと、題名・概要欄の翻訳を付ける</li>
+  <li>自分の動画に字幕を付け、この道具で付けた字幕を差し替える</li>
   <li>公開されている動画の一覧と検索結果を読む</li>
 </ul>
-<p>動画の公開、公開の予約、すでにある動画の書き換えと削除はしません。</p>
+<p>動画の公開と公開の予約はしません。動画の削除と、すでにある動画の題名・概要欄・公開の範囲などの書き換えもしません。すでにある動画にするのは、字幕を足すことと、この道具で足した字幕を差し替えることだけです（公開したあとの動画にも足します）。字幕は消しません。</p>
 
 <h2>求める権限</h2>
 <ul>
   <li><code>youtube.readonly</code>、<code>yt-analytics.readonly</code>：自分のチャンネルの動画の一覧と数字を読むため</li>
-  <li><code>youtube.upload</code>：新しい動画を非公開で保存し、サムネイルを付けるため</li>
+  <li><code>youtube.upload</code>：新しい動画を非公開で保存し、サムネイルと翻訳を付けるため</li>
+  <li><code>youtube.force-ssl</code>：字幕を使うチャンネルでだけ求めます。動画の書き換えと削除もできる広い権限ですが、この道具は、チャンネルと動画の確認、字幕の一覧・追加・差し替えにだけ使います</li>
 </ul>
 <p>データの扱いは <a href="privacy.html">プライバシーポリシー</a> に書いています。</p>
 
@@ -47,11 +49,12 @@
 <p>A personal tool for running my own YouTube channels. I am the only user, and it is not distributed.</p>
 <ul>
   <li>Reads statistics of videos on my own channels (views, watch time, retention, traffic sources, thumbnail impressions)</li>
-  <li>Uploads finished videos to my own channels as <strong>private</strong> and sets their thumbnails</li>
+  <li>Uploads finished videos to my own channels as <strong>private</strong>, with their thumbnails and translated titles and descriptions</li>
+  <li>Adds captions to my own videos and replaces captions that this tool added</li>
   <li>Reads public video listings and search results</li>
 </ul>
-<p>It never publishes or schedules a video, and never edits or deletes existing videos.</p>
-<p>It requests <code>youtube.readonly</code> and <code>yt-analytics.readonly</code> to read my own channel data, and <code>youtube.upload</code> to upload private videos and set thumbnails. See the <a href="privacy.html">Privacy Policy</a>.</p>
+<p>It never publishes or schedules a video. It never deletes videos or captions, and never changes the title, description or privacy setting of an existing video. The only changes it makes to an existing video are adding captions and replacing captions that it added itself, including on videos that are already public.</p>
+<p>It requests <code>youtube.readonly</code> and <code>yt-analytics.readonly</code> to read my own channel data, and <code>youtube.upload</code> to upload private videos and set thumbnails. Only for channels that use captions, it also requests <code>youtube.force-ssl</code>. This scope is broad enough to edit and delete videos, but this tool uses it only to check the channel and the video, and to list, add and replace captions. See the <a href="privacy.html">Privacy Policy</a>.</p>
 <p><strong>Terms:</strong> This tool uses YouTube API Services. By using it, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
 </div>
 </body>
